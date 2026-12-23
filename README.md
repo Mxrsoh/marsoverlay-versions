@@ -2,12 +2,13 @@
 
 Overlays pour **Le Mans Ultimate** et **Assetto Corsa** (Windows).
 
-## [⬇ Télécharger la dernière version](https://github.com/Mxrsoh/marsoverlay-versions/releases/latest/download/MarsOverlay.zip)
+## [⬇ Télécharger la dernière version](https://github.com/Mxrsoh/marsoverlay-versions/releases/latest/download/MarsOverlay-Setup.exe)
 
-1. Clic droit sur `MarsOverlay.zip`, puis **Extraire tout**. Garder le dossier `_internal` à côté de l'exe.
-2. Lancer **MarsOverlay.exe**. Si Windows affiche « Windows a protégé votre ordinateur » :
+1. Lancer **MarsOverlay-Setup.exe**.
+2. Si Windows affiche « Windows a protégé votre ordinateur » :
    **Informations complémentaires**, puis **Exécuter quand même** (l'application n'est pas signée).
 
-Pour mettre à jour : quitter MarsOverlay et remplacer le dossier. Les réglages et l'historique sont conservés.
+Ensuite, MarsOverlay se met à jour en un clic : numéro de version, en bas à gauche de la fenêtre.
+Les réglages et l'historique sont conservés.
 
 Ce dépôt ne contient que les versions publiées ; le code est ailleurs (dépôt privé).
